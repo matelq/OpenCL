@@ -126,7 +126,7 @@ void profile_matrix_times_vector(int n, OpenCL& opencl) {
     kernel.setArg(4, n);
 
     opencl.queue.flush();
-    auto t2 = clock_type::now();  // Конец copy-in - ДОБАВИТЬ ЭТУ СТРОКУ
+    auto t2 = clock_type::now();
 
     // OpenCl запуск ядра с work-group размером 256
     const int local_size = 256;
